@@ -1,1 +1,11 @@
-# bangla-meme-post-skill
+# Bangla Meme Post Skill
+
+বাংলা মিম ও কোট পোস্ট (১০৮০×১৩৫০ PNG) বানানোর জন্য একটি Claude স্কিল।
+
+## ব্যবহার
+1. `bangla-meme-post` ফোল্ডারটি zip করুন।
+2. Claude-এ স্কিল হিসেবে আপলোড করুন।
+3. বলুন: "পরীক্ষার আগের রাত নিয়ে একটা মিম পোস্ট বানাও"
+
+## License
+MIT
